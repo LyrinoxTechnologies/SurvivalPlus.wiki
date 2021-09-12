@@ -234,7 +234,7 @@ For a more detailed description of the thirst system, check out the Hydration Wi
       water: 18
 ```
 
-### **Energy System**
+### **ENERGY SYSTEM**
 ***
 
 For a more detailed explanation of the energy system, check out the Energy Wiki
