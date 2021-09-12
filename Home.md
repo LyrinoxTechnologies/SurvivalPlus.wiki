@@ -21,22 +21,21 @@
     * [Compass](https://github.com/VetheonGames/SurvivalPlus/wiki/Tools#compass-)
     * [Campfire](https://github.com/VetheonGames/SurvivalPlus/wiki/Tools#campfire-)
     * [Grappling Hook](https://github.com/VetheonGames/SurvivalPlus/wiki/Tools#grappling-hook-)
-  * Advanced Tools
-  * Recipes
-  * Energy
-  * Food
-  * Farming & Farming
-    * Food
-    * Food Diversity
-    * Farming
-  * Hydration
-  * Status
-  * Features
-    * Local Chat
+  * [Advanced Tools](https://github.com/VetheonGames/SurvivalPlus/wiki/Advanced-Tools)
+  * [Recipes](https://github.com/VetheonGames/SurvivalPlus/wiki/Tools#recipes)
+  * [Energy](https://github.com/VetheonGames/SurvivalPlus/wiki/Energy)
+  * [Food & Farming](https://github.com/VetheonGames/SurvivalPlus/wiki/Food-&-Farming)
+    * [Food](https://github.com/VetheonGames/SurvivalPlus/wiki/Food-&-Farming#food)
+    * [Food Diversity](https://github.com/VetheonGames/SurvivalPlus/wiki/Food-&-Farming#food-diversity)
+    * [Farming](https://github.com/VetheonGames/SurvivalPlus/wiki/Food-&-Farming#farming)
+  * [Hydration](https://github.com/VetheonGames/SurvivalPlus/wiki/Hydration)
+  * [Status](https://github.com/VetheonGames/SurvivalPlus/wiki/Status)
+  * [Features](https://github.com/VetheonGames/SurvivalPlus/wiki/Features)
+    * [Local Chat](https://github.com/VetheonGames/SurvivalPlus/wiki/Features#local-chat)
 
 ### **ADMIN THINGS**
 ***
 
-  * Commands
-  * Permissions
-  * Placeholders
+  * [Commands](https://github.com/VetheonGames/SurvivalPlus/wiki/Commands#commands)
+  * [Permissions](https://github.com/VetheonGames/SurvivalPlus/wiki/Commands#permissions)
+  * [Placeholders](https://github.com/VetheonGames/SurvivalPlus/wiki/Placeholders)
