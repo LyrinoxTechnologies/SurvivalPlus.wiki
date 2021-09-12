@@ -3,8 +3,8 @@
 ## **GETTING STARTED**
 ***
   * [Intro](https://github.com/VetheonGames/SurvivalPlus/wiki/Intro)
-  * Installation
-  * Config
+  * [Installation](https://github.com/VetheonGames/SurvivalPlus/wiki/Installation)
+  * [Config](https://github.com/VetheonGames/SurvivalPlus/wiki/Config)
 
 ### **MORE INFO**
 ***
