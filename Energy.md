@@ -16,7 +16,7 @@ When it's at lower levels, the player will suffer some not-so-nice effects.
 
 * When a player sleeps thru the night (ex: all players sleep at the same time and night is skipped) the player's energy will be increased to the maximum value
 * If night can't be skipped a player can lay in their bed and their energy will slowly climb
-* Drinking coffee will increase a player's energy (handy if a player is mining, busy doing a task or not close to a bed)
+* Drinking [coffee](https://github.com/VetheonGames/SurvivalPlus/wiki/Hydration#coffee-) will increase a player's energy (handy if a player is mining, busy doing a task or not close to a bed)
 
 
 ## **ENERGY EFFECTS**
@@ -48,4 +48,4 @@ Many values for the energy system can be modified in the config:
     coffee: true
 ```
 
-Check out Status for info on how to check your energy level.
+Check out [Status](https://github.com/VetheonGames/SurvivalPlus/wiki/Status) for info on how to check your energy level.
