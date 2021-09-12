@@ -16,7 +16,7 @@ We decided to change up some of the vanilla recipes so the player is required to
 ## **THIRST, NUTRIENTS & FATIGUE** ![](https://camo.githubusercontent.com/b6532cc42b09cbd3e581c60a1b6bdaf6f9fdc2fa42c6c2076b1fdd77b56dab0a/68747470733a2f2f692e696d6775722e636f6d2f7a516837464c442e706e67)
 
 
-It always seems too easy to stay alive in Minecraft right? You just have to eat and blamo, you are healed. We added thirst, nutrients, and fatigue. You will need to drink water, eat a variety of foods and sleep enough to stay healthy.
+It always seems too easy to stay alive in Minecraft right? You just have to eat and blamo, you are healed. We added [thirst](https://github.com/VetheonGames/SurvivalPlus/wiki/Hydration#thirst), [nutrients](https://github.com/VetheonGames/SurvivalPlus/wiki/Food-&-Farming#food-diversity), and [fatigue](https://github.com/VetheonGames/SurvivalPlus/wiki/Energy). You will need to drink water, eat a variety of foods and sleep enough to stay healthy.
 
 ## **SHARED WORKBENCH** ![](https://camo.githubusercontent.com/8474bc0a399f1c584e35205794ae893e863b8ed2c344b6c94a6b2593f9b8eeb7/68747470733a2f2f692e696d6775722e636f6d2f734536523746572e706e67)
 
