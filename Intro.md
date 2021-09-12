@@ -1,12 +1,12 @@
 ### Welcome to SurvivalPlus
 
-***
+
 
 SurvivalPlus is a Minecraft plugin that adds new contents and experience to Minecraft Survival gameplay
 
 ### Core Feature Showcase
 
-***
+
 
 ## Getting Started
 
@@ -28,3 +28,20 @@ Fear not, a new bunch of new items are added within this plugin.
 
 
 ![](https://camo.githubusercontent.com/01c69627eb619a7c20cd0f88c7bd65358a563daf434c0bf0550a54c546cfe25f/68747470733a2f2f692e696d6775722e636f6d2f7358396d4953332e706e67)
+
+* Punching wood? Nope. You must use a Hatcher or an Axe for breaking any wooden blocks.
+* Digging dirt with your bare hands? Nope. You must use a Shovel for breaking any dirt/sandy blocks.
+* Breaking stone? You must use a Mattock or Pickaxe for breaking any hard blocks.
+* Gathering fruits or vegetables? You must use a Sickle for harvesting crops.
+* Cut strings or disarm TnT? You must use a Shears for cutting.
+* Placing artificial blocks? You must use a Hammer in your offhand for placing blocks.
+
+### Survive and thrive
+
+
+
+
+First, find some trees. Gather some sticks by breaking the leaves.
+
+* Leaves have 25% chance to drop 1 stick, otherwise no drop.
+Sticks are also obtainable from Saplings.
