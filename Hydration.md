@@ -1,6 +1,6 @@
 # **THIRST**
 
-Thirst caps at 40 points, reduced when exhaustion point reaches the maximum. If Thirst drops to 0, the player will suffer from dehydration and loses health. See Status for info on how to check your thirst status.
+Thirst caps at 40 points, reduced when exhaustion point reaches the maximum. If Thirst drops to 0, the player will suffer from dehydration and loses health. See [Status](https://github.com/VetheonGames/SurvivalPlus/wiki/Status) for info on how to check your thirst status.
 
 ### **Thirst points:**
 * Melon Slices restore 6 points
