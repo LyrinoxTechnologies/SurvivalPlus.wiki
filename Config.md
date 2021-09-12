@@ -186,7 +186,7 @@ Mechanics:
 ### **THIRST**
 ***
 
-For a more detailed description of the thirst system, check out the Hydration Wiki
+For a more detailed description of the thirst system, check out the [Hydration Wiki](https://github.com/VetheonGames/SurvivalPlus/wiki/Hydration)
 
 ```YAML
  Thirst:
@@ -237,7 +237,7 @@ For a more detailed description of the thirst system, check out the Hydration Wi
 ### **ENERGY SYSTEM**
 ***
 
-For a more detailed explanation of the energy system, check out the Energy Wiki
+For a more detailed explanation of the energy system, check out the [Energy Wiki](https://github.com/VetheonGames/SurvivalPlus/wiki/Energy)
 
 ```YAML
     # Players will have an energy level out of 20, as it drops, players will get weak and suffer some bad effects
