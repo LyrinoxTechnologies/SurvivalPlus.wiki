@@ -7,8 +7,8 @@ The bars are also presented when consuming items. (If ScoreboardStatus is not en
 ## **/status can have one argument to show specific details**
 * all - show all status
 * hunger - toggle/show hunger value
-* thirst - toggle/show thirst value
-* energy - toggle/show energy level
-* nutrients - toggle/show nutrient values
+* thirst - toggle/show [thirst](https://github.com/VetheonGames/SurvivalPlus/wiki/Hydration#thirst) value
+* energy - toggle/show [energy](https://github.com/VetheonGames/SurvivalPlus/wiki/Energy) level
+* nutrients - toggle/show [nutrient](https://github.com/VetheonGames/SurvivalPlus/wiki/Food-&-Farming#food-diversity) values
 * none - toggle all status messages off
 Alerts will be displayed when either one drops down to a dangerous value. (Scoreboard Mode is off)
