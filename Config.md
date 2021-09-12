@@ -233,3 +233,195 @@ For a more detailed description of the thirst system, check out the Hydration Wi
       # Only used if PurifyWater is disabled
       water: 18
 ```
+
+### **Energy System**
+***
+
+For a more detailed explanation of the energy system, check out the Energy Wiki
+
+```YAML
+    # Players will have an energy level out of 20, as it drops, players will get weak and suffer some bad effects
+  Energy:
+    # With this enabled, players will need to sleep often or risk losing energy
+    enabled: true
+    # Warn the player via message when energy starts dropping below 10
+    warning: true
+    # The amount of energy a player loses every 5 seconds of gameplay
+    # Default (0.015) equivalent to 3.6 levels in 1 MC day (20 minutes)
+    drain-rate: 0.015
+    # If the player is in a cold biome, exposed to the sky, drain energy quicker
+    # Default (0.015) equivalent to 3.6 levels in 1 MC day (20 minutes)
+    # Setting to 0 will disable this
+    cold-drain-rate: 0.015
+    # Every 5 seconds a player spends in bed, the level of energy to increase
+    sleeping-refresh-rate: 0.83 # Default (0.83) equivalent to 10 levels in 1 minute
+    # Every 5 seconds a player spends sitting in a chair, the level of energy to increase
+    # (Will only work if chairs are enabled)
+    chair-refresh-rate: 0.25 # Default (0.41) equivalent to 3 levels in 1 minute
+    # Players doing exhaustive tasks (such as mining, running, jumping) will lose energy quicker
+    # Amount to drop per exhaustion reset (when the player's hunger bar drops) (set to 0 to disable)
+    exhaustion: 0.15
+    # Enables coffee recipes and effects (Drink coffee to regain energy)
+    coffee: true
+    # Player will get a few minutes of absorption when their energy is high
+    absorption: true
+    # Player will get a few minutes of haste when their energy is high
+    haste: true
+
+  Hunger:
+    # The level of hunger a player starts out with (max = 40)(this is a mixture of hunger and saturation)
+    Starting-Amount: 30
+    # The level of hunger a player will receive after respawning after death (max = 40)
+    Respawn-Amount: 30
+
+  # Players can set a waypoint to a location using a compass
+  CompassWaypoint:
+    enabled: true
+    # Whether a player is able to set a point for each world
+    per-world: true
+  # Players can eat a tropical fish to teleport to their waypoint
+  # (Clownfish was the old type that's why this is still here)
+  Clownfish: true
+
+  # Enables fermented skin recipes
+  FermentedSkin: true
+
+  # Enables living slime
+  LivingSlime: true
+
+  # When a player throws a snowball it will place a snow layer on the ground
+  SnowballRevamp: true
+
+  # Currently disabled, do not use!!!
+  SnowGenerationRevamp: false
+  
+  FarmingProducts:
+    Bread: true
+    Cookie: true
+
+  # Enables chairs and the blocks that can be used for chairs
+  Chairs:
+    Enabled: true
+    MaxChairWidth: 2
+    # These must be Bukkit material Enums
+    # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
+    AllowedBlocks:
+      - OAK_STAIRS
+      - SPRUCE_STAIRS
+      - JUNGLE_STAIRS
+      - BIRCH_STAIRS
+      - ACACIA_STAIRS
+      - DARK_OAK_STAIRS
+      - SANDSTONE_STAIRS
+      - COBBLESTONE_STAIRS
+      - BRICK_STAIRS
+      - STONE_BRICK_STAIRS
+      - NETHER_BRICK_STAIRS
+      - QUARTZ_STAIRS
+      - RED_SANDSTONE_STAIRS
+      - PURPUR_STAIRS
+      - PRISMARINE_STAIRS
+      - PRISMARINE_BRICK_STAIRS
+      - DARK_PRISMARINE_STAIRS
+
+  # EXPERIMENTAL FEATURE
+  # DO NOT USE
+  BurnoutTorches:
+    Enabled: false
+    # Time (in seconds) before torch will burn out
+    BurnoutTime: 60
+    # If burnout torches can be re-lit
+    Relightable: true
+    # If non persistent torches will drop a torch when broken, if disabled will drop a stick
+    DropTorch: true
+    # If persistent torches are enabled
+    PersistentTorches: true
+
+  # WEATHER MECHANICS
+  # These mechanics change how weather affects the player
+  Weather:
+    Enabled: false
+    # Speed modifiers adjust player's speed based on weather
+    speed:
+      # This is the base speed (vanilla speed = 0.10) when a player is in normal conditions
+      base: 0.10
+      # The speed when the player is in the rain
+      rain: 0.085
+      # The speed when the player is in the rain and its thundering
+      storm: 0.075
+      # The speed when the player is walking on snow
+      snow: 0.065
+      # The speed when the player is walking in a snow storm
+      snowstorm: 0.05
+
+# Mechanics that flow around entities
+Entity-Mechanics:
+  # When a player opens a chest in the nether, and it contains gold items, zombie pigmen will attack the player
+  pigmen-chests:
+    enabled: false
+    # Max radius to check for zombie pigmen around chests
+    distance: 24
+    # Speeds up the pigmen when they are triggered (1.0 = no increase in speed)
+    speed-modifier: 1.3
+  # When a player has a beekeeper suit on they will not take damage from bee stings
+  beekeeper-suit:
+    enabled: true
+  # When a player kills a zombie/zombie villager/drowned/husk/zombie horse they may drop suspicious meat
+  # This meat has a random chance of a good or bad effect added to it
+  suspicious-meat:
+    enabled: true
+    # Chance of drops (out of 100)
+    chance: 15
+  # When enabled, breeding chickens will not spawn baby chickens, but rather drop eggs
+  # The eggs that drop during breeding will always spawn a chicken
+  # The eggs that drop naturally by chickens are not affected by this
+  chicken-breeding:
+    enabled: true
+    # The maximum amount of eggs that will drop when breeding (random between 1 and this number)
+    max-eggs: 4
+    # Chickens spawned from eggs will always be a baby
+    always-baby: true
+    # The amount of ticks this chicken will be a baby for
+    # If 'always-baby = false' this time will only be applied to baby chickens
+    # Vanilla default = 24,000 ticks = 20 minutes
+    baby-ticks: 48000
+
+# Enables custom recipes (Overrides vanilla recipes)
+# Disable these if you prefer to just use the vanilla recipes
+Recipes:
+  Saddle: true
+  Nametag: true
+  PackedIce: true
+  LeatherBard: true
+  IronBard: true
+  GoldBard: true
+  DiamondBard: true
+  ClayBrick: true
+  QuartzBlock: true
+  WoolString: true
+  WebString: true
+  Ice: true
+  Clay: true
+  Diorite: false
+  Granite: false
+  Andesite: false
+  Gravel: true
+  Slimeball: true
+  Cobweb: true
+  SaplingToSticks: true
+  FishingRod: true
+  Furnace: true
+  Workbench: true
+
+# Enables legendary items
+LegendaryItems:
+  CanRepair: true
+  ValkyrieAxe: true
+  QuartzPickaxe: true
+  ObsidianMace: true
+  GiantBlade: true
+  BlazeSword: true
+  NotchApple: true
+  GoldArmorBuff: true
+
+```
