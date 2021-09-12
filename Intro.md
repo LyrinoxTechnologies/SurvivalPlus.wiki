@@ -96,7 +96,7 @@ Harvest cows and sheep to obtain Leather and String(from Wool)
 If you are thirsty, craft a **Bowl** to obtain water.
 Simply **throw** 1 **Bowl into a water source**, it will become a **Water Bowl**. 
 
-Drinking it will quench the thirst, but purified water is recommended when cauldrons are affordable. (See section Hydration).
+Drinking it will quench the thirst, but purified water is recommended when cauldrons are affordable. (See section [Hydration](https://github.com/VetheonGames/SurvivalPlus/wiki/Hydration)).
 
 ### **Plan & Craft**
 ***
