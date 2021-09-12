@@ -1,1 +1,1 @@
-Welcome to the SurvivalPlus wiki!
+### SurvivalPlus Wiki
