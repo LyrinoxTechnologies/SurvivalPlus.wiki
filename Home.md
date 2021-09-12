@@ -1,4 +1,4 @@
-### **SurvivalPlus Wiki**
+### **SURVIVAL PLUS WIKI**
 
 ## **GETTING STARTED**
 ***
@@ -34,7 +34,7 @@
   * Features
     * Local Chat
 
-### **Admin**
+### **ADMIN THINGS**
 ***
 
   * Commands
